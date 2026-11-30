@@ -3,8 +3,10 @@ import time
 from pathlib import Path
 from langchain_google_genai import ChatGoogleGenerativeAI
 from main import load_rag, PROMPT
+import os
+from dotenv import load_dotenv
 
-
+load_dotenv()
 EVAL_PATH = Path("eval.json")
 RESULTS_PATH = Path("eval_results.json")
 MAX_GEN_EVALS = 10   # Start with 10 to stay comfortably under free-tier limits
